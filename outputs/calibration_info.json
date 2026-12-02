@@ -1,0 +1,9 @@
+{
+  "oof_samples": 216,
+  "oof_weather_only_rmse": 0.17845814017691664,
+  "oof_satellite_only_rmse": 0.19930228893665042,
+  "oof_gated_rmse": 0.17845814017691664,
+  "gate_alpha": 0.0,
+  "gate_gamma": 1.009731187280951,
+  "conformal_q90": 1.9658025943085802
+}
